@@ -1,0 +1,19 @@
+.
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── CHANGELOG.md
+├── docs/
+│   ├── installation.md
+│   ├── windows-cursor31-notes.md
+│   ├── troubleshooting.md
+│   ├── philosophy.md
+│   └── examples/
+├── global-user-rules/
+│   └── CURSOR_USER_RULES.md
+├── project-template/
+│   └── .cursor/
+│       ├── rules/
+│       └── skills/
+└── scripts/
+    └── pack-release.ps1
