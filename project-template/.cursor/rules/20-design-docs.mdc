@@ -1,0 +1,32 @@
+---
+globs:
+  - "docs/**/*.md"
+  - "**/*design*.md"
+  - "**/*architecture*.md"
+  - "**/*方案*.md"
+  - "**/*设计*.md"
+---
+
+# Design Docs
+
+Use this structure for solution docs, detailed design docs, architecture docs, and ADR-like documents.
+
+## Default structure
+
+1. background and problem definition
+2. goals and non-goals
+3. current state and constraints
+4. option comparison
+5. recommended option
+6. detailed design
+7. risks and rollback
+8. validation plan
+9. references
+
+## Requirements
+
+- normally provide at least two options
+- if only one realistic option exists, explain why
+- distinguish verified facts from design assumptions
+- verify important external technical claims first
+- for prototype/MVP, explicitly mark temporary compromises and demo-only parts

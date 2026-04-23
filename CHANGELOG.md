@@ -12,4 +12,4 @@
   - arch-review
   - implement-core
   - prototype-mvp
-- Added Windows 11 + Cursor 3.1 notes
+- Added installation, troubleshooting, and Windows 11 + Cursor 3.1 notes

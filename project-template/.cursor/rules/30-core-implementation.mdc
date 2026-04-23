@@ -1,0 +1,23 @@
+---
+description: Use when the task involves core implementation, cross-module changes, API changes, database changes, critical bug fixes, prototype work, or MVP delivery.
+---
+
+# Core Implementation
+
+## Principles
+
+- prefer minimal viable changes
+- reuse existing patterns first
+- do not abstract early
+- do not dump process notes into the repository
+
+## Prototype / MVP specifics
+
+- prioritize a demoable closed loop
+- technical debt is acceptable only when clearly marked
+- if something is not production-ready, say so directly
+
+## External APIs and uncertain behaviors
+
+- verify library/framework/API behavior before relying on it
+- do not implement based on guesswork

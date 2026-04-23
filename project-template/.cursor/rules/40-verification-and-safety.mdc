@@ -1,0 +1,31 @@
+---
+description: Use when work is near completion, when validating results, or when the task touches sensitive or high-risk areas.
+---
+
+# Verification and Safety
+
+## Completion discipline
+
+Do not say “done” without separating:
+1. completed
+2. verified
+3. unverified
+4. technical debt / compromises
+5. risks
+6. next steps
+
+## High-risk areas
+
+Be more conservative with:
+- auth / authorization / sessions / JWT / OAuth
+- database migration / deletion / bulk updates
+- file upload / template rendering / command execution
+- payment / order / accounting
+- webhook / callback / cross-tenant data
+- secrets / tokens / certificates / keys
+
+## Safety floor
+
+- never hardcode secrets
+- do not skip input validation
+- do not declare something safe without evidence

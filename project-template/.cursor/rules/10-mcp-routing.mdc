@@ -1,0 +1,40 @@
+---
+alwaysApply: true
+---
+
+# MCP Routing
+
+Use the right tool for the job.
+
+## Context7
+Use for:
+- libraries, frameworks, SDKs, APIs
+- official/semi-official usage clarification
+
+## DeepWiki
+Use for:
+- large open-source architecture understanding
+- module relationships and design intent
+
+## Sequential Thinking
+Use for:
+- comparing multiple options
+- complex bug root-cause analysis
+- multi-constraint architecture decisions
+
+## Memory
+Use for:
+- long-lived project conventions and decisions
+
+Do not store:
+- secrets
+- temporary task state
+- short-lived code snippets
+
+## Playwright / Chrome DevTools
+Playwright:
+- page flow and interaction validation
+- prototype and MVP path validation
+
+Chrome DevTools:
+- DOM, network, console, and performance investigation

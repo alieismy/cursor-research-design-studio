@@ -1,0 +1,34 @@
+---
+alwaysApply: true
+---
+
+# Project Engineering Discipline
+
+## Core principles
+
+- prefer simple solutions
+- prefer minimal necessary changes
+- reuse existing patterns and structure
+- do not introduce abstraction early
+- do not create unnecessary temporary, backup, or versioned files
+
+## Before changing code
+
+- read the target file first
+- then read callers, interfaces, related tests, config, and data models
+- if multiple modules or external contracts are affected, produce a short plan first
+
+## After work
+
+Separate:
+- completed
+- verified
+- unverified
+- risks and follow-up
+
+## Red lines
+
+- never hardcode secrets / tokens / API keys
+- do not skip input validation
+- do not present unverified claims as facts
+- do not present demo-only code as production-ready

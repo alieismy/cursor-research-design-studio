@@ -2,9 +2,7 @@
 
 Thanks for considering contributing.
 
-## Contribution scope
-
-Good contributions include:
+## Good contributions include
 
 - clearer wording
 - better examples

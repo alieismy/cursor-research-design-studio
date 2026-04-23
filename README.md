@@ -31,33 +31,26 @@ This repo is different:
 - it explicitly supports **prototype / MVP workflows**
 - it tries to reduce hallucination through **evidence discipline**
 
-## Design principles
+## Three-layer model
 
-### 1. Keep global rules short
-Global User Rules should only contain:
+### 1. Global User Rules
+Use this layer for cross-project preferences:
 - language preference
 - factuality / evidence discipline
 - analysis style
 - output style
 - personal long-term preferences
 
-They should **not** contain:
-- repository structure
-- stack-specific conventions
-- task state files
-- project-specific workflows
-
-### 2. Put project constraints into Project Rules
-Project Rules should cover:
+### 2. Project Rules
+Use this layer for repository-level constraints:
 - engineering discipline
 - MCP routing
 - document structure
 - implementation boundaries
 - validation and safety constraints
 
-### 3. Use Skills for explicit workflows
-Skills are used for repeatable workflows such as:
-
+### 3. Skills
+Use this layer for explicit, reusable workflows:
 - `/deep-research`
 - `/design-doc`
 - `/arch-review`
@@ -72,6 +65,7 @@ Skills are used for repeatable workflows such as:
 ├── LICENSE
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
+├── .gitignore
 ├── docs/
 │   ├── installation.md
 │   ├── windows-cursor31-notes.md
@@ -127,7 +121,6 @@ Copy the contents of:
 into your own project’s `.cursor/` directory.
 
 ### 3. Use the skills in Agent Chat
-Examples:
 
 ```text
 /deep-research Compare OpenTelemetry adoption patterns in Java and Go services.
@@ -136,6 +129,23 @@ Examples:
 /implement-core Implement idempotent payment callback handling.
 /prototype-mvp Build an internal MVP for knowledge search.
 ```
+
+## Recommended workflow
+
+### Unknown topic
+1. `/deep-research`
+2. `/design-doc`
+
+### Design first
+1. `/design-doc`
+2. `/arch-review`
+
+### Build after design
+1. `/implement-core`
+
+### Prototype / MVP
+1. `/prototype-mvp`
+2. `/arch-review` if needed
 
 ## Who should use this repo
 
@@ -162,7 +172,7 @@ It is intentionally opinionated and focused.
 
 Planned improvements:
 
-- more examples
+- more real examples
 - more language/framework overlays
 - optional subagent versions
 - optional hooks
@@ -174,7 +184,7 @@ Contributions are welcome, especially in these areas:
 
 - better examples
 - refined wording for rules
-- new skills that fit the same philosophy
+- new lightweight skills
 - translations
 - Windows / macOS / Linux setup notes
 - framework overlays that remain lightweight
@@ -188,4 +198,4 @@ Please keep contributions aligned with these principles:
 
 ## License
 
-Recommended: **MIT** for maximum reuse, or **CC0-1.0** if you want it to be as frictionless as possible for copying and remixing.
+MIT
